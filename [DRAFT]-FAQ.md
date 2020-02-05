@@ -1,14 +1,15 @@
-
+# FAQ
 
 
 Do you have a process chart?
-
-It would be great to get a processchart on the standard order processing using the webservice. When we know the standard process, I think its easier to understand when to send requests and in which order we have to send the request to the webservice.
+It would be great to get a process chart on the standard order processing using the web service. When we know the standard process, I think its easier to understand when to send requests and in which order we have to send the request to the web service.
+> Answer: Good question, we are currently working on it!
  
 Here are some questions regarding the API docs:
-1.       Authentication: is there an example how the authentification process works? There are 2 calls to request and reset the token, but its not clear when these calls are needed.
+1.       Authentication: is there an example how the authentification process works? There are 2 calls to request and reset the token, but it's not clear when these calls are needed.
 
-Answer: the get token is used on go.imn.io 
+> Answer: the get token is used on go.imn.io to allow you to get copy/paste the token you have to use to connect to our API from an application that you have developed.
+> The reset operation allows you to change your API token if you need it for security reasons for example.
 
 Is there a limited lifespan for the token? Do we have to reset the token regularly?
 
