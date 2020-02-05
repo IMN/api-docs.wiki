@@ -1,6 +1,3 @@
-# FAQ
-
-
 ### Do you have a process chart?
 It would be great to get a process chart on the standard order processing using the web service. When we know the standard process, I think its easier to understand when to send requests and in which order we have to send the request to the web service.
 
