@@ -52,4 +52,4 @@ The correlation id is a [Guid](https://fr.wikipedia.org/wiki/Globally_Unique_Ide
 
 ### Call “Set an Order's merchant information”: What do you need this information for? Why is this information important and in which case should we update it?
 
-_Answer: This operation is useful for you in fact because you will be able to flag which orders have been synchronized with your e-commerce software. You will be able to search orders using this identifier if you want_
+_Answer: This operation is useful for you in fact because you will be able to flag which orders have been synchronized with your e-commerce software. You will be able to search orders using this identifier if you want._
