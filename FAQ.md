@@ -4,7 +4,10 @@
 ### Do you have a process chart?
 It would be great to get a process chart on the standard order processing using the web service. When we know the standard process, I think its easier to understand when to send requests and in which order we have to send the request to the web service.
 
-_Answer: Good question, we are currently working on it!_
+_Answer: Good question, we are currently working on it!
+Please see the order synchronization process that we recommend you to implement:_
+
+![here](https://raw.githubusercontent.com/IMN/api-docs/master/20246ACE-CE43-4D49-8A0A-7644D9BA30E5.jpeg)
 
 ### Authentication: is there an example how the authentification process works? There are 2 calls to request and reset the token, but it's not clear when these calls are needed.
 
